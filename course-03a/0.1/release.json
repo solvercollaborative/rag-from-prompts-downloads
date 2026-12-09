@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "course": "3a",
+  "materials_version": "0.1",
+  "directory": "course-03a/0.1",
+  "fixture_source_commit": "57cff7aa19f578eff6d5d6fc4262730a52837c1a",
+  "archive": "materials.zip.age",
+  "archive_sha256": "a4269e48fe4c2e7dec7f2d845e5f5e706f8386c39bc559f5f9f557a667fa4eb6",
+  "archive_bytes": 85156,
+  "decrypted_zip_sha256": "434caed617e1c2db8acba92910e49469533d9cad0724a6738445514a53fd753f",
+  "files": [
+    {
+      "path": "dana-card-back.png",
+      "bytes": 21954,
+      "sha256": "503045bf55ed83958d83bcf34f6f91fdaa7766adbde0dd83b8cc15b018af3348"
+    },
+    {
+      "path": "dana-card-front.png",
+      "bytes": 31112,
+      "sha256": "3a371f25674b89083fce3cde0c29c07311fab4d0307510e7937b72c751769bc9"
+    },
+    {
+      "path": "dana-directory.png",
+      "bytes": 39843,
+      "sha256": "e67a06f2914e6accb0b9f1f7982fadac5bb267acd133d5c45b26e62d299daa8c"
+    }
+  ]
+}
